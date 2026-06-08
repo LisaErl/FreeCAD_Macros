@@ -51,7 +51,7 @@ def getMacros():
             folder = "/".join(folder[root_split_len:])
         else:
             folder = ""
-        strtime = time.strftime('%d.%m.%Y', time.localtime(os.path.getmtime(file)))
+        strtime = time.strftime('%Y-%m-%d', time.localtime(os.path.getmtime(file)))
         valid = isValid(file)
         if isValid(file):
             filenames.append([tail, strtime, folder])
